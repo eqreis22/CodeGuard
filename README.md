@@ -1,5 +1,9 @@
 # CodeGuard - Documentação Completa do Projeto
 
+## Repositório no GitHub
+
+O código-fonte do projeto está disponível em: <https://github.com/eqreis22/CodeGuard.git>
+
 ## 1. Visão geral
 
 O CodeGuard é uma aplicação web que auxilia na identificação de padrões de segurança potencialmente inseguros em trechos de código-fonte. O usuário pode digitar ou enviar um arquivo, iniciar a análise e visualizar achados organizados por severidade, categoria e linha.
