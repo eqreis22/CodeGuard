@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="theme-color" content="#07111f" />
+    <title>CodeGuard | Revisao segura</title>
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="app-shell">
+      <header class="topbar">
+        <a class="brand" href="#" aria-label="CodeGuard inicio">
+          <span class="brand-mark" aria-hidden="true">
+            <svg viewBox="0 0 24 24"><path d="M12 2 4.5 5v5.8c0 4.7 3.2 9.1 7.5 10.2 4.3-1.1 7.5-5.5 7.5-10.2V5L12 2Zm0 4.1 3.8 1.5v3.2c0 2.7-1.5 5.4-3.8 6.5-2.3-1.1-3.8-3.8-3.8-6.5V7.6L12 6.1Zm-1 7.1 1-1.5 1 1.5-1 1.5-1-1.5Z"/></svg>
+          </span>
+          <span>Code<span>Guard</span></span>
+        </a>
+        <div class="topbar-actions">
+          <span class="status"><i></i> Motor local ativo</span>
+          <button class="icon-button" id="themeButton" type="button" aria-label="Alternar tema">
+            <svg viewBox="0 0 24 24"><path d="M12 3a9 9 0 1 0 9 9c0-.4 0-.8-.1-1.2A7 7 0 0 1 13.2 3H12Z"/></svg>
+          </button>
+        </div>
+      </header>
+
+      <main>
+        <section class="intro">
+          <p class="eyebrow">REVISÃO ORIENTADA À SEGURANÇA</p>
+          <h1>Analise código antes que ele <span>se torne risco.</span></h1>
+          <p class="subtitle">Cole um trecho ou envie um arquivo para identificar padrões inseguros com explicações e recomendações práticas.</p>
+        </section>
+
+        <section class="workspace">
+          <div class="editor-panel panel">
+            <div class="panel-header">
+              <div>
+                <span class="step">01</span>
+                <h2>Código-fonte</h2>
+              </div>
+              <label class="upload-button" for="fileInput">
+                <svg viewBox="0 0 24 24"><path d="M12 16V4m0 0L7 9m5-5 5 5M5 14v4a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-4"/></svg>
+                Upload
+              </label>
+              <input id="fileInput" type="file" accept=".js,.jsx,.ts,.tsx,.py,.java,.php,.html,.css,.json,.env,.txt,.cs,.rb,.go,.c,.cpp" hidden />
+            </div>
+            <div class="editor-wrap">
+              <div class="filebar">
+                <span id="fileName">trecho-de-codigo.js</span>
+                <span id="lineCount">1 linha</span>
+              </div>
+              <textarea id="codeInput" spellcheck="false" aria-label="Código para análise"></textarea>
+            </div>
+            <div class="editor-footer">
+              <button class="secondary-button" id="clearButton" type="button">Limpar</button>
+              <button class="primary-button" id="analyzeButton" type="button">
+                <svg viewBox="0 0 24 24"><path d="m9 18 6-6-6-6"/><circle cx="12" cy="12" r="9"/></svg>
+                Analisar código
+              </button>
+            </div>
+          </div>
+
+          <div class="results-panel panel">
+            <div class="panel-header">
+              <div>
+                <span class="step">02</span>
+                <h2>Achados</h2>
+              </div>
+              <span class="risk-badge" id="riskBadge">Aguardando análise</span>
+            </div>
+            <div class="results-scroll" id="results" aria-live="polite">
+              <div class="empty-state" id="emptyState">
+                <div class="empty-icon">
+                  <svg viewBox="0 0 24 24"><path d="M12 2 4.5 5v5.8c0 4.7 3.2 9.1 7.5 10.2 4.3-1.1 7.5-5.5 7.5-10.2V5L12 2Zm-3 10 2 2 4-4"/></svg>
+                </div>
+                <h3>Pronto para revisar</h3>
+                <p>Os achados de segurança aparecerão aqui após a análise.</p>
+              </div>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
