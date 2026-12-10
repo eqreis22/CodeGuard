@@ -8,8 +8,24 @@
   "version": "1.0.0",
   "private": true,
   "type": "module",
+  "description": "O código-fonte do projeto está disponível em: <https://github.com/eqreis22/CodeGuard.git>",
+  "main": "analyzer.js",
   "scripts": {
     "start": "node server.js",
     "test": "node --test tests/analyzer.test.js"
-  }
+  },
+  "directories": {
+    "doc": "docs",
+    "test": "tests"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/eqreis22/CodeGuard.git"
+  },
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/eqreis22/CodeGuard/issues"
+  },
+  "homepage": "https://github.com/eqreis22/CodeGuard#readme"
 }
