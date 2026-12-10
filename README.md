@@ -98,7 +98,7 @@ A porta pode ser alterada por meio da variável de ambiente `PORT`.
 Exemplo no PowerShell:
 
 ```powershell
-$env:PORT=3000
+$env:PORT=8000
 npm start
 ```
 
@@ -271,3 +271,5 @@ O projeto pode evoluir nas seguintes áreas:
 O CodeGuard demonstra um fluxo completo de aplicação web de segurança: entrada de código, análise heurística, classificação de risco, apresentação visual e testes básicos. Sua maior qualidade é a simplicidade: não exige backend de análise, conta com processamento local e permite integração fácil de novas regras.
 
 Para uso real, recomenda-se combinar o CodeGuard com ferramentas maduras de análise estática, testes automatizados, revisão por pares e processos contínuos de segurança no ciclo de desenvolvimento.
+
+### Criado por Erllison Reis
