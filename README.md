@@ -52,8 +52,15 @@ CodeGuard/
 |-- server.js
 |-- package.json
 |-- tests/
-|   `-- analyzer.test.js
-`-- DOCUMENTACAO_PROJETO.md
+|   |-- analyzer.test.js
+|   `-- fixtures/
+|       |-- vulnerable.js
+|       |-- vulnerable.py
+|       |-- application.env
+|       `-- clean.txt
+|-- docs/
+|   `-- README.pdf
+`-- README.md
 ```
 
 ### Arquivos principais
@@ -65,6 +72,11 @@ CodeGuard/
 - `server.js`: inicia um servidor HTTP local e entrega os arquivos estáticos da aplicação.
 - `package.json`: declara metadados, dependências e comandos npm.
 - `tests/analyzer.test.js`: valida alguns cenários básicos do analisador.
+- `tests/fixtures/vulnerable.js`: fornece um arquivo JavaScript com segredo, senha, entrada externa e consulta SQL concatenada para testar o upload.
+- `tests/fixtures/vulnerable.py`: fornece um arquivo Python com senha em texto puro, modo de depuração e execução dinâmica.
+- `tests/fixtures/application.env`: fornece um arquivo de ambiente com credenciais e modo de depuração.
+- `tests/fixtures/clean.txt`: fornece um arquivo sem padrões monitorados pelas regras atuais.
+- `docs/README.pdf`: contém esta documentação em formato PDF.
 
 ## 4. Execução do projeto
 
@@ -234,6 +246,17 @@ Os cenários atuais cobrem:
 4. retorno vazio para entrada composta apenas por espaços ou quebras de linha.
 
 Os testes confirmaram que os quatro cenários passam.
+
+### Arquivos de exemplo para upload
+
+A pasta `tests/fixtures/` contém arquivos prontos para serem enviados pela interface da aplicação:
+
+| Arquivo | Finalidade |
+|---|---|
+| `vulnerable.js` | Testar detecção de segredo, senha, entrada externa e SQL concatenado em JavaScript |
+| `vulnerable.py` | Testar detecção de senha em texto puro, depuração ativa e execução dinâmica em Python |
+| `application.env` | Testar credenciais hardcoded e modo de depuração em um arquivo de ambiente |
+| `clean.txt` | Verificar o estado sem achados em um arquivo composto por texto comum |
 
 ## 10. Segurança e privacidade
 
